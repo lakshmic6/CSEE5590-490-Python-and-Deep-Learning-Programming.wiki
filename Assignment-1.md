@@ -118,16 +118,12 @@ In the fourth part, we would think about two individual records and afterward cr
 ``### LIMITATIONS:``
 
 speed
+
 version compatibility
+
+
 In task 3 it is not accepting float values.
 
-In the initial segment of the task, we have composed a program in Pycharm, for approving the secret word, regardless of whether it meets the security prerequisites or not. When we finish composing the program, we would then run the content. Python to the greater part of the point takes after best down approach. Dislike aggregation based dialect, but rather translator dialect. After that capacity is called and input is taken, it would run every one of the tenets through each approval run and confirm whether the secret word meets security necessities or not. 
-
-In the second part, we have composed program to perform different activities on strings and get the required outcomes. When we take the string input, at that point we would pass the string as info at that point perform tasks to turn around the string, print center expressions of the string and to print the longest word in the string. 
-
-In the third part, we have composed program to discover the triplets from the rundown that would entireties up to zero. When we run the program, the rundown of numerical passages is passed on to the capacity and each number is added to some other two numbers in the rundown and is confirmed whether the rundown entireties up to zero or not. 
-
-In the fourth part, we would think about two individual records and afterward cross them in like manner for client ask for based outcomes. We pronounce two records with understudies of two unique classes and after that pass them on to the capacity to analyze both the rundowns. After examination, it would produce the arrangement of understudies who are in both the classes and furthermore understudies who have taken just a single class.
 
 ``## REFERENCES:``
 stackoverflow - password check & tuplets
