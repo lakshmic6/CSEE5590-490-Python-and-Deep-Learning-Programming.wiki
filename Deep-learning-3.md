@@ -48,8 +48,7 @@ PyCharm: 3.4
 Tensor board
 
 `_**Data-Set:**_`
-
-google
+IMBD
 
 `_**Evaluation and discussion:**_`
 
