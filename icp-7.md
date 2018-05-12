@@ -28,3 +28,7 @@ The program is run for 100 episode displaying episode score at each step. Here t
 
 ![](https://github.com/lakshmic6/CSEE5590-490-Python-and-Deep-Learning-Programming/blob/master/DL%20ICP7/documentation/op2.PNG?raw=true)
 
+`__REFERENCE:__`
+
+https://gym.openai.com/docs/
+
